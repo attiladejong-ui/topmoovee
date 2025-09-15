@@ -1,0 +1,71 @@
+#EXTM3U
+
+# Filmek Premier 2025
+#EXTINF:0,Fegyverek -Weapons (2025) HD
+#EXTGRP:Filmek Premier 2025
+https://hls1-cdn38.cloudlionscdn.com/hls/rjkhIwgPLYVkX9SVcscKLyw335TRv2/index_2592x1080.m3u8
+#EXTINF:0,Szuper jégciklon
+#EXTGRP:Filmek Premier 2025
+https://s1-hls1-cdn39.cloudlionscdn.com/hls/ega4qIcxyJzHImfGNb4RKNkGGIxeSF/index_1920x1080.m3u8
+#EXTINF:0,Démonok között Utolsó rítusok 2025
+#EXTGRP:Filmek Premier 2025
+https://hls2-cdn25.cloudlionscdn.com/hls/phWYX7E0ogh2Y5fHvVUgLuy8fdkI35/index_1280x720.m3u8
+
+# Filmek Magyar
+#EXTINF:0,Egy szoknya egy nadrág
+#EXTGRP:Filmek Magyar
+https://hls1-cdn38.cloudlionscdn.com/hls/EFgzU3sX8FZzreMTnZfV6Neb3tEIab/index_1920x1080.m3u8
+#EXTINF:0,Halálos tavasz
+#EXTGRP:Filmek Magyar
+https://s1-hls1-cdn40.rdr2games.com/hls/Dsndij0Pj9MTW3edpPCE8B7MI5SbAy/index_1920x1080.m3u8?token=f3cbc013b3c9e328e8dce721c3693106-1757443165-89.46.10.71-ec0d8567c4f67814riQkxtgxVUJjBMsiyLWKwAih2ni8iRh4fbf4b226dc36
+#EXTINF:0,Különös vadászat
+#EXTGRP:Filmek Magyar
+https://hls1-cdn29.cloudlionscdn.com/hls/0PCF3x4BfXqbDNHUVMcNjqxZrFjOtA/index_720x480.m3u8
+#EXTINF:0,Egri Csillagok (1968)
+#EXTGRP:Filmek Magyar
+https://hls1-cdn37.cloudlionscdn.com/hls/pZIxAjVh0uycuUluWNSb6oHAjplv9e/index_1920x1080.m3u8
+#EXTINF:0,Egy őrült éjszaka (1969)
+#EXTGRP:Filmek Magyar
+https://hls1-cdn37.cloudlionscdn.com/hls/dDIBUCqb39jMLvc1aAxTtigQsg9eXi/index_1920x1080.m3u8
+#EXTINF:0,Ripacsok
+#EXTGRP:Filmek Magyar
+https://s2-hls2-cdn34.cloudlionscdn.com/hls/yHUdu5jOOrosSKFXCoypIRzUWt3n2i/index_628x480.m3u8
+#EXTINF:0,Lovagias ügy
+#EXTGRP:Filmek Magyar
+https://hls1-cdn44.cloudlionscdn.com/hls/zKMsJlS3poDcD48Of6mOqJkUCraQQU/index_640x480.m3u8
+#EXTINF:0,Ha megjön Jozsef
+#EXTGRP:Filmek Magyar
+https://hls1-cdn44.cloudlionscdn.com/hls/TdNVdF5RC6456fonTrtIFtOCzWkDSb/index_656x480.m3u8
+#EXTINF:0,Megint tanú (1995)
+#EXTGRP:Filmek Magyar
+https://s1-hls2-cdn28.rdr2games.com/hls/O2n7MX4QhdMKPEnTSqoZVpL5DZhHLF/index_886x480.m3u8
+#EXTINF:0,Hattyúdal (1964)
+#EXTGRP:Filmek Magyar
+https://s1-hls2-cdn28.rdr2games.com/hls/T6HiahB5gB1k39O9YEHwtNCtOSxHei/index_1280x720.m3u8
+#EXTINF:0,Utószezon
+#EXTGRP:Filmek Magyar
+https://hls1-cdn37.cloudlionscdn.com/hls/713mgGwKZsnzabxxCpPRycRKVv2gcw/index_640x480.m3u8
+#EXTINF:0,Két emelet boldogság
+#EXTGRP:Filmek Magyar
+https://hls2-cdn31.cloudlionscdn.com/hls/GZensHESzqDHIGBvVwxCvcD6uJF6jQ/index_852x480.m3u8
+#EXTINF:0,Hatalom (2023)
+#EXTGRP:Filmek Magyar
+https://hls1-cdn44.cloudlionscdn.com/hls/8gp2XwiLWNQpC2NAu2KccYovgRx570/index_1920x1080.m3u8
+#EXTINF:0,Zimmer Feri 2
+#EXTGRP:Filmek Magyar
+https://hls2-cdn31.cloudlionscdn.com/hls/wGDlZ6HRLKtVRJzCwZLDw92pTOeQA9/index_1920x1080.m3u8
+#EXTINF:0,Ámbár tanár úr
+#EXTGRP:Filmek Magyar
+https://hls1-cdn38.cloudlionscdn.com/hls/0GioKy1McPEmoUD5WMatkbrSO4Yobb/index_1920x1080.m3u8
+#EXTINF:0,Miss Arizona
+#EXTGRP:Filmek Magyar
+https://hls1-cdn37.cloudlionscdn.com/hls/lE5TezipU9iKbKv05ajPQJTK825Ll7/index_1920x1080.m3u8
+#EXTINF:0,Egy szerelem három éjszakája
+#EXTGRP:Filmek Magyar
+https://hls1-cdn44.cloudlionscdn.com/hls/HH2z4VkHlTXrYtamnYza1TDagsmQwL/index_1718x720.m3u8
+#EXTINF:0,Pogány Madonna
+#EXTGRP:Filmek Magyar
+https://s1-hls2-cdn28.rdr2games.com/hls/SqHTo00u7r04v67Sypuh4FGLi4ww7z/index_640x480.m3u8
+#EXTINF:0,2x2 Néha Öt (1954)
+#EXTGRP:Filmek Magyar
+https://s1-hls2-cdn28.rdr2games.com/hls/Cpn7zzdaRdxsRuExHP1TzYYvXI3eg4/index_1920x1080.m3u8
